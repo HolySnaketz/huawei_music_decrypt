@@ -1,0 +1,2 @@
+# huawei_music_decrypt
+用于解密华为音乐下载的歌曲的工具
